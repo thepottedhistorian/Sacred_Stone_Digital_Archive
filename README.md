@@ -8,22 +8,49 @@
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/Content%20License-CC%20BY--NC%204.0-lightgrey.svg?style=flat-square)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Office](https://img.shields.io/badge/Office-Baronial%20Webministry-emerald.svg?style=flat-square)](https://sacredstone.atlantia.sca.org/)
 
-**Baronial Webministry — Kingdom of Atlantia**  
+**Baronial Webministry | Kingdom of Atlantia**  
 **Webminister / Steward:** Ailís inghean Uí Riagáin (Rebecca Short)  
 **Official Portal:** [sacredstone.atlantia.sca.org](https://sacredstone.atlantia.sca.org/)
 
 ---
 
-## 🏛️ Overview
-This repository serves as the official archival space and central code registry for web applications, automation pipelines, and digital administrative infrastructure developed for the **Barony of the Sacred Stone** within the **Kingdom of Atlantia** (Society for Creative Anachronism). 
+## 📋 Project Overview
 
-It acts as an enduring digital scriptorium: cataloging custom Google Workspace tools, front-end event portals, cross-platform communication dispatchers, and administrative utilities that support baronial officers, event autocrats, and the broader populace.
+### What It Does
+The **Sacred Stone Digital Archive** is a multi-project web administration, digital communications, and logistics repository built for the **Barony of the Sacred Stone** (Kingdom of Atlantia, Society for Creative Anachronism). It houses custom WordPress themes, static event websites, automated calendar-to-Discord and WordPress publishing pipelines, and a self-service inventory checkout portal.
+
+### Why I Built It
+Running web operations and communications for an active non-profit branch requires keeping multiple websites current, distributing recurring event announcements across email, web, and Discord without duplicating manual entry, and tracking shared organizational equipment across officer transitions. I built this repository both to automate those recurring administrative workflows and to provide clean, documented handoff packages for future webministers.
+
+### Key Features
+* **Multi-Site Web Administration:** Custom WordPress themes, branch portals (`sacredstone.atlantia.sca.org` and `middlegate.atlantia.sca.org`), and responsive HTML5/CSS3 event microsites.
+* **Cross-Channel Publishing Automation:** Google Apps Script tools that ingest calendar requests, compile weekly WordPress event digests, and dispatch rich-embed Discord announcements with pre-send preview modals.
+* **Equipment & Asset Checkout Portal:** A web-based Quartermaster Inventory Portal backed by Google Sheets and Google Drive image linking for browsing and requesting physical branch assets.
+* **Officer Handoff & Governance Standards:** Standardized module documentation, sanitized `PropertiesService` configuration, and policy-compliant version control designed for volunteer continuity.
+
+### My Role
+As Baronial Webminister and systems developer, I architected, built, deployed, and maintain the websites, WordPress themes, and Google Apps Script automation suites in this archive, combining traditional web development with AI-assisted coding and testing workflows.
+
+---
+
+## 📸 Interface & Portal Previews
+
+> *Screenshots using public-facing or sanitized views can be added to `docs/images/` and linked here:*
+> - **Baronial & Canton WordPress Portals** (`docs/images/sacred-stone-wordpress-portal.png`)
+> - **Cross-Platform Event Digest & Discord Preview Modal** (`docs/images/sacred-stone-digest-preview.png`)
+> - **Quartermaster Inventory & Asset Checkout Portal** (`docs/images/sacred-stone-quartermaster-portal.png`)
+> - **Hand-Coded Event Microsite (*Baronial Birthday / Martinmas*)** (`docs/images/sacred-stone-event-microsite.png`)
+
+---
+
+## 🏛️ Archival Mission
+Beyond day-to-day operations, this repository acts as an enduring digital scriptorium: cataloging custom Google Workspace tools, front-end event portals, cross-platform communication dispatchers, and administrative utilities that support baronial officers, event autocrats, and the broader populace.
 
 ---
 
 ## 📁 Project Directory
 
-```text
+~~~text
 Sacred_Stone_Digital_Archive/
 │
 ├── baronial social tools/
@@ -59,7 +86,7 @@ Sacred_Stone_Digital_Archive/
 │   └── .gitkeep                        # Git structure persistence placeholder
 │
 └── README.md                           # Master repository catalog and stewardship standards
-```
+~~~
 
 ---
 
@@ -129,21 +156,21 @@ Under the following terms:
 
 All software source code contained within this repository is licensed under the **Apache License, Version 2.0**:
 
-```text
+~~~text
 Copyright (c) 2026 Rebecca Short (Ailís inghean Uí Riagáin) / Barony of the Sacred Stone
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
-    [https://www.apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)
+    https://www.apache.org/licenses/LICENSE-2.0
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
-```
+~~~
 
 ---
 
